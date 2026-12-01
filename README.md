@@ -116,7 +116,7 @@ We provide the weights trained under multi-class, few-shot, and super multi-clas
     <td>R448<sup>2</sup>-C392<sup>2</sup></td>
     <td><a href="https://drive.google.com/file/d/15UtpeFveG2azUQmhogoET2HifEyIKSvX/view?usp=sharing">model</a></td>
     <td><a href="https://drive.google.com/file/d/1MFZcRNwALdPPv1Wemk5_1WLq76BINdky/view?usp=sharing">model</a></td>
-    <td><a href="https://drive.google.com/file/d/1vGHPDTu7IFMGBUYzZ73kWvUuCjNchJHH/view?usp=sharing">model</a></td>
+    <td><a href="https://drive.google.com/file/d/1PwzSh4jcp5qgXlhsnMD5vD6rQxQUhWdF/view?usp=sharing">model</a></td>
   </tr>
   <tr align="center">
     <td>Few-shot-2</td>
@@ -135,7 +135,7 @@ We provide the weights trained under multi-class, few-shot, and super multi-clas
   <tr align="center">
     <td>Super-Multi-Class</td>
     <td>R448<sup>2</sup>-C392<sup>2</sup></td>
-    <td colspan="3"><a href="https://drive.google.com/file/d/1hfzSOXlxYfKnZzvG6TmgIIxE9Bjp5XbL/view?usp=sharing">model</a></td>
+    <td colspan="3"><a href="https://drive.google.com/file/d/10khg6lEsP3z4rcOfsHstLrtBbg2O4E8r/view?usp=sharing">model</a></td>
   </tr>
 </table>
 
